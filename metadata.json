@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Research Assistant CLI",
+  "description": "A tool that takes a PDF or raw text, uses Gemini to summarize the content, and outputs a structured summary including title, topic, research question, methods, results, and key takeaways.",
+  "requestFramePermissions": []
+}
